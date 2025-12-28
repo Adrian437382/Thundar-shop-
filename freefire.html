@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خرید جم فری فایر | تندر شاپ</title>
+    <meta name="description" content="خرید جم فری فایر با آیدی و واریز فوری">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #facc15;
+            --secondary-color: #7c3aed;
+            --bg-dark: #0f172a;
+            --glass-bg: rgba(15, 23, 42, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+    }
+    @layer base {
+        body { @apply bg-[var(--bg-dark)] text-white font-['Vazirmatn']; }
+        h1, h2, h3, h4, h5, h6 { @apply font-bold; }
+    }
+    @layer components {
+        .glass-panel { @apply bg-[var(--glass-bg)] backdrop-blur-md border border-[var(--glass-border)]; }
+        .btn-primary { @apply bg-[var(--primary-color)] text-black font-bold py-2 px-6 rounded-lg hover:bg-yellow-300 transition-colors duration-300 flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(250,204,21,0.5)]; }
+        .btn-secondary { @apply bg-[var(--secondary-color)] text-white font-bold py-2 px-6 rounded-lg hover:bg-violet-500 transition-colors duration-300 flex items-center justify-center gap-2; }
+        .nav-link { @apply text-gray-300 hover:text-[var(--primary-color)] transition-colors duration-200 cursor-pointer; }
+        .input-field { @apply w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:border-[var(--primary-color)] transition-all; }
+    }
+    </style>
+    
+    <script>
+        window.CATEGORY_TYPE = 'gem';
+        window.PAGE_TITLE = 'فری فایر';
+        window.PAGE_DESCRIPTION = 'خرید جم فری فایر (Free Fire) با ارزان‌ترین قیمت و واریز سریع';
+        window.BG_IMAGE = 'https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop';
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+    <script src="data/products.js"></script>
+    <script type="text/babel" src="components/Icons.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/ProductCard.js"></script>
+    <script type="text/babel" src="components/ProductList.js"></script>
+    <script type="text/babel" src="components/AuthModal.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="category-app.js"></script>
+</body>
+</html>
